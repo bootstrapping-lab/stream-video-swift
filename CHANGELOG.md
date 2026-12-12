@@ -4,6 +4,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 # Upcoming
 
+### ✅ Added
+- `InjectedValues[\.cameraCapturerOverride]` lets an app supply the camera capturer a call publishes from (for example both cameras at once through `AVCaptureMultiCamSession`, composited into one picture). Frames still go through the processing pipeline; the SDK's camera-specific operations do nothing while it is set.
+
 ### 🔄 Changed
 
 # [1.54.0](https://github.com/GetStream/stream-video-swift/releases/tag/1.54.0)
